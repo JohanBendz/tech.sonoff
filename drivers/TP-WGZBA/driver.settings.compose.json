@@ -1,0 +1,1553 @@
+[
+  {
+    "type": "group",
+    "label": {
+      "en": "Radar and display",
+      "de": "Radar und Display"
+    },
+    "children": [
+      {
+        "id": "radar_info",
+        "type": "label",
+        "label": {
+          "en": "Currently set",
+          "de": "Aktuell eingestellt"
+        },
+        "value": "–"
+      },
+      {
+        "id": "radar_detection",
+        "type": "checkbox",
+        "value": true,
+        "label": {
+          "en": "Wake display on approach (radar)",
+          "de": "Display bei Annäherung einschalten (Radar)"
+        }
+      },
+      {
+        "id": "radar_sensitivity",
+        "type": "dropdown",
+        "value": "medium",
+        "label": {
+          "en": "Radar sensitivity",
+          "de": "Radarempfindlichkeit"
+        },
+        "values": [
+          {
+            "id": "low",
+            "label": {
+              "en": "Low",
+              "de": "Niedrig"
+            }
+          },
+          {
+            "id": "medium",
+            "label": {
+              "en": "Medium",
+              "de": "Mittel"
+            }
+          },
+          {
+            "id": "high",
+            "label": {
+              "en": "High",
+              "de": "Hoch"
+            }
+          }
+        ]
+      },
+      {
+        "id": "radar_do_not_disturb",
+        "type": "checkbox",
+        "value": false,
+        "label": {
+          "en": "Do not disturb",
+          "de": "Nicht stören"
+        },
+        "hint": {
+          "en": "Between “Do not disturb from” and “Do not disturb until” the radar does not wake the display.",
+          "de": "Zwischen „Nicht stören ab“ und „Nicht stören bis“ schaltet das Radar das Display nicht ein."
+        }
+      },
+      {
+        "id": "radar_dnd_start",
+        "type": "dropdown",
+        "value": "00:00",
+        "label": {
+          "en": "Do not disturb from",
+          "de": "Nicht stören ab"
+        },
+        "values": [
+          {
+            "id": "00:00",
+            "label": {
+              "en": "00:00"
+            }
+          },
+          {
+            "id": "00:15",
+            "label": {
+              "en": "00:15"
+            }
+          },
+          {
+            "id": "00:30",
+            "label": {
+              "en": "00:30"
+            }
+          },
+          {
+            "id": "00:45",
+            "label": {
+              "en": "00:45"
+            }
+          },
+          {
+            "id": "01:00",
+            "label": {
+              "en": "01:00"
+            }
+          },
+          {
+            "id": "01:15",
+            "label": {
+              "en": "01:15"
+            }
+          },
+          {
+            "id": "01:30",
+            "label": {
+              "en": "01:30"
+            }
+          },
+          {
+            "id": "01:45",
+            "label": {
+              "en": "01:45"
+            }
+          },
+          {
+            "id": "02:00",
+            "label": {
+              "en": "02:00"
+            }
+          },
+          {
+            "id": "02:15",
+            "label": {
+              "en": "02:15"
+            }
+          },
+          {
+            "id": "02:30",
+            "label": {
+              "en": "02:30"
+            }
+          },
+          {
+            "id": "02:45",
+            "label": {
+              "en": "02:45"
+            }
+          },
+          {
+            "id": "03:00",
+            "label": {
+              "en": "03:00"
+            }
+          },
+          {
+            "id": "03:15",
+            "label": {
+              "en": "03:15"
+            }
+          },
+          {
+            "id": "03:30",
+            "label": {
+              "en": "03:30"
+            }
+          },
+          {
+            "id": "03:45",
+            "label": {
+              "en": "03:45"
+            }
+          },
+          {
+            "id": "04:00",
+            "label": {
+              "en": "04:00"
+            }
+          },
+          {
+            "id": "04:15",
+            "label": {
+              "en": "04:15"
+            }
+          },
+          {
+            "id": "04:30",
+            "label": {
+              "en": "04:30"
+            }
+          },
+          {
+            "id": "04:45",
+            "label": {
+              "en": "04:45"
+            }
+          },
+          {
+            "id": "05:00",
+            "label": {
+              "en": "05:00"
+            }
+          },
+          {
+            "id": "05:15",
+            "label": {
+              "en": "05:15"
+            }
+          },
+          {
+            "id": "05:30",
+            "label": {
+              "en": "05:30"
+            }
+          },
+          {
+            "id": "05:45",
+            "label": {
+              "en": "05:45"
+            }
+          },
+          {
+            "id": "06:00",
+            "label": {
+              "en": "06:00"
+            }
+          },
+          {
+            "id": "06:15",
+            "label": {
+              "en": "06:15"
+            }
+          },
+          {
+            "id": "06:30",
+            "label": {
+              "en": "06:30"
+            }
+          },
+          {
+            "id": "06:45",
+            "label": {
+              "en": "06:45"
+            }
+          },
+          {
+            "id": "07:00",
+            "label": {
+              "en": "07:00"
+            }
+          },
+          {
+            "id": "07:15",
+            "label": {
+              "en": "07:15"
+            }
+          },
+          {
+            "id": "07:30",
+            "label": {
+              "en": "07:30"
+            }
+          },
+          {
+            "id": "07:45",
+            "label": {
+              "en": "07:45"
+            }
+          },
+          {
+            "id": "08:00",
+            "label": {
+              "en": "08:00"
+            }
+          },
+          {
+            "id": "08:15",
+            "label": {
+              "en": "08:15"
+            }
+          },
+          {
+            "id": "08:30",
+            "label": {
+              "en": "08:30"
+            }
+          },
+          {
+            "id": "08:45",
+            "label": {
+              "en": "08:45"
+            }
+          },
+          {
+            "id": "09:00",
+            "label": {
+              "en": "09:00"
+            }
+          },
+          {
+            "id": "09:15",
+            "label": {
+              "en": "09:15"
+            }
+          },
+          {
+            "id": "09:30",
+            "label": {
+              "en": "09:30"
+            }
+          },
+          {
+            "id": "09:45",
+            "label": {
+              "en": "09:45"
+            }
+          },
+          {
+            "id": "10:00",
+            "label": {
+              "en": "10:00"
+            }
+          },
+          {
+            "id": "10:15",
+            "label": {
+              "en": "10:15"
+            }
+          },
+          {
+            "id": "10:30",
+            "label": {
+              "en": "10:30"
+            }
+          },
+          {
+            "id": "10:45",
+            "label": {
+              "en": "10:45"
+            }
+          },
+          {
+            "id": "11:00",
+            "label": {
+              "en": "11:00"
+            }
+          },
+          {
+            "id": "11:15",
+            "label": {
+              "en": "11:15"
+            }
+          },
+          {
+            "id": "11:30",
+            "label": {
+              "en": "11:30"
+            }
+          },
+          {
+            "id": "11:45",
+            "label": {
+              "en": "11:45"
+            }
+          },
+          {
+            "id": "12:00",
+            "label": {
+              "en": "12:00"
+            }
+          },
+          {
+            "id": "12:15",
+            "label": {
+              "en": "12:15"
+            }
+          },
+          {
+            "id": "12:30",
+            "label": {
+              "en": "12:30"
+            }
+          },
+          {
+            "id": "12:45",
+            "label": {
+              "en": "12:45"
+            }
+          },
+          {
+            "id": "13:00",
+            "label": {
+              "en": "13:00"
+            }
+          },
+          {
+            "id": "13:15",
+            "label": {
+              "en": "13:15"
+            }
+          },
+          {
+            "id": "13:30",
+            "label": {
+              "en": "13:30"
+            }
+          },
+          {
+            "id": "13:45",
+            "label": {
+              "en": "13:45"
+            }
+          },
+          {
+            "id": "14:00",
+            "label": {
+              "en": "14:00"
+            }
+          },
+          {
+            "id": "14:15",
+            "label": {
+              "en": "14:15"
+            }
+          },
+          {
+            "id": "14:30",
+            "label": {
+              "en": "14:30"
+            }
+          },
+          {
+            "id": "14:45",
+            "label": {
+              "en": "14:45"
+            }
+          },
+          {
+            "id": "15:00",
+            "label": {
+              "en": "15:00"
+            }
+          },
+          {
+            "id": "15:15",
+            "label": {
+              "en": "15:15"
+            }
+          },
+          {
+            "id": "15:30",
+            "label": {
+              "en": "15:30"
+            }
+          },
+          {
+            "id": "15:45",
+            "label": {
+              "en": "15:45"
+            }
+          },
+          {
+            "id": "16:00",
+            "label": {
+              "en": "16:00"
+            }
+          },
+          {
+            "id": "16:15",
+            "label": {
+              "en": "16:15"
+            }
+          },
+          {
+            "id": "16:30",
+            "label": {
+              "en": "16:30"
+            }
+          },
+          {
+            "id": "16:45",
+            "label": {
+              "en": "16:45"
+            }
+          },
+          {
+            "id": "17:00",
+            "label": {
+              "en": "17:00"
+            }
+          },
+          {
+            "id": "17:15",
+            "label": {
+              "en": "17:15"
+            }
+          },
+          {
+            "id": "17:30",
+            "label": {
+              "en": "17:30"
+            }
+          },
+          {
+            "id": "17:45",
+            "label": {
+              "en": "17:45"
+            }
+          },
+          {
+            "id": "18:00",
+            "label": {
+              "en": "18:00"
+            }
+          },
+          {
+            "id": "18:15",
+            "label": {
+              "en": "18:15"
+            }
+          },
+          {
+            "id": "18:30",
+            "label": {
+              "en": "18:30"
+            }
+          },
+          {
+            "id": "18:45",
+            "label": {
+              "en": "18:45"
+            }
+          },
+          {
+            "id": "19:00",
+            "label": {
+              "en": "19:00"
+            }
+          },
+          {
+            "id": "19:15",
+            "label": {
+              "en": "19:15"
+            }
+          },
+          {
+            "id": "19:30",
+            "label": {
+              "en": "19:30"
+            }
+          },
+          {
+            "id": "19:45",
+            "label": {
+              "en": "19:45"
+            }
+          },
+          {
+            "id": "20:00",
+            "label": {
+              "en": "20:00"
+            }
+          },
+          {
+            "id": "20:15",
+            "label": {
+              "en": "20:15"
+            }
+          },
+          {
+            "id": "20:30",
+            "label": {
+              "en": "20:30"
+            }
+          },
+          {
+            "id": "20:45",
+            "label": {
+              "en": "20:45"
+            }
+          },
+          {
+            "id": "21:00",
+            "label": {
+              "en": "21:00"
+            }
+          },
+          {
+            "id": "21:15",
+            "label": {
+              "en": "21:15"
+            }
+          },
+          {
+            "id": "21:30",
+            "label": {
+              "en": "21:30"
+            }
+          },
+          {
+            "id": "21:45",
+            "label": {
+              "en": "21:45"
+            }
+          },
+          {
+            "id": "22:00",
+            "label": {
+              "en": "22:00"
+            }
+          },
+          {
+            "id": "22:15",
+            "label": {
+              "en": "22:15"
+            }
+          },
+          {
+            "id": "22:30",
+            "label": {
+              "en": "22:30"
+            }
+          },
+          {
+            "id": "22:45",
+            "label": {
+              "en": "22:45"
+            }
+          },
+          {
+            "id": "23:00",
+            "label": {
+              "en": "23:00"
+            }
+          },
+          {
+            "id": "23:15",
+            "label": {
+              "en": "23:15"
+            }
+          },
+          {
+            "id": "23:30",
+            "label": {
+              "en": "23:30"
+            }
+          },
+          {
+            "id": "23:45",
+            "label": {
+              "en": "23:45"
+            }
+          }
+        ]
+      },
+      {
+        "id": "radar_dnd_end",
+        "type": "dropdown",
+        "value": "00:00",
+        "label": {
+          "en": "Do not disturb until",
+          "de": "Nicht stören bis"
+        },
+        "values": [
+          {
+            "id": "00:00",
+            "label": {
+              "en": "00:00"
+            }
+          },
+          {
+            "id": "00:15",
+            "label": {
+              "en": "00:15"
+            }
+          },
+          {
+            "id": "00:30",
+            "label": {
+              "en": "00:30"
+            }
+          },
+          {
+            "id": "00:45",
+            "label": {
+              "en": "00:45"
+            }
+          },
+          {
+            "id": "01:00",
+            "label": {
+              "en": "01:00"
+            }
+          },
+          {
+            "id": "01:15",
+            "label": {
+              "en": "01:15"
+            }
+          },
+          {
+            "id": "01:30",
+            "label": {
+              "en": "01:30"
+            }
+          },
+          {
+            "id": "01:45",
+            "label": {
+              "en": "01:45"
+            }
+          },
+          {
+            "id": "02:00",
+            "label": {
+              "en": "02:00"
+            }
+          },
+          {
+            "id": "02:15",
+            "label": {
+              "en": "02:15"
+            }
+          },
+          {
+            "id": "02:30",
+            "label": {
+              "en": "02:30"
+            }
+          },
+          {
+            "id": "02:45",
+            "label": {
+              "en": "02:45"
+            }
+          },
+          {
+            "id": "03:00",
+            "label": {
+              "en": "03:00"
+            }
+          },
+          {
+            "id": "03:15",
+            "label": {
+              "en": "03:15"
+            }
+          },
+          {
+            "id": "03:30",
+            "label": {
+              "en": "03:30"
+            }
+          },
+          {
+            "id": "03:45",
+            "label": {
+              "en": "03:45"
+            }
+          },
+          {
+            "id": "04:00",
+            "label": {
+              "en": "04:00"
+            }
+          },
+          {
+            "id": "04:15",
+            "label": {
+              "en": "04:15"
+            }
+          },
+          {
+            "id": "04:30",
+            "label": {
+              "en": "04:30"
+            }
+          },
+          {
+            "id": "04:45",
+            "label": {
+              "en": "04:45"
+            }
+          },
+          {
+            "id": "05:00",
+            "label": {
+              "en": "05:00"
+            }
+          },
+          {
+            "id": "05:15",
+            "label": {
+              "en": "05:15"
+            }
+          },
+          {
+            "id": "05:30",
+            "label": {
+              "en": "05:30"
+            }
+          },
+          {
+            "id": "05:45",
+            "label": {
+              "en": "05:45"
+            }
+          },
+          {
+            "id": "06:00",
+            "label": {
+              "en": "06:00"
+            }
+          },
+          {
+            "id": "06:15",
+            "label": {
+              "en": "06:15"
+            }
+          },
+          {
+            "id": "06:30",
+            "label": {
+              "en": "06:30"
+            }
+          },
+          {
+            "id": "06:45",
+            "label": {
+              "en": "06:45"
+            }
+          },
+          {
+            "id": "07:00",
+            "label": {
+              "en": "07:00"
+            }
+          },
+          {
+            "id": "07:15",
+            "label": {
+              "en": "07:15"
+            }
+          },
+          {
+            "id": "07:30",
+            "label": {
+              "en": "07:30"
+            }
+          },
+          {
+            "id": "07:45",
+            "label": {
+              "en": "07:45"
+            }
+          },
+          {
+            "id": "08:00",
+            "label": {
+              "en": "08:00"
+            }
+          },
+          {
+            "id": "08:15",
+            "label": {
+              "en": "08:15"
+            }
+          },
+          {
+            "id": "08:30",
+            "label": {
+              "en": "08:30"
+            }
+          },
+          {
+            "id": "08:45",
+            "label": {
+              "en": "08:45"
+            }
+          },
+          {
+            "id": "09:00",
+            "label": {
+              "en": "09:00"
+            }
+          },
+          {
+            "id": "09:15",
+            "label": {
+              "en": "09:15"
+            }
+          },
+          {
+            "id": "09:30",
+            "label": {
+              "en": "09:30"
+            }
+          },
+          {
+            "id": "09:45",
+            "label": {
+              "en": "09:45"
+            }
+          },
+          {
+            "id": "10:00",
+            "label": {
+              "en": "10:00"
+            }
+          },
+          {
+            "id": "10:15",
+            "label": {
+              "en": "10:15"
+            }
+          },
+          {
+            "id": "10:30",
+            "label": {
+              "en": "10:30"
+            }
+          },
+          {
+            "id": "10:45",
+            "label": {
+              "en": "10:45"
+            }
+          },
+          {
+            "id": "11:00",
+            "label": {
+              "en": "11:00"
+            }
+          },
+          {
+            "id": "11:15",
+            "label": {
+              "en": "11:15"
+            }
+          },
+          {
+            "id": "11:30",
+            "label": {
+              "en": "11:30"
+            }
+          },
+          {
+            "id": "11:45",
+            "label": {
+              "en": "11:45"
+            }
+          },
+          {
+            "id": "12:00",
+            "label": {
+              "en": "12:00"
+            }
+          },
+          {
+            "id": "12:15",
+            "label": {
+              "en": "12:15"
+            }
+          },
+          {
+            "id": "12:30",
+            "label": {
+              "en": "12:30"
+            }
+          },
+          {
+            "id": "12:45",
+            "label": {
+              "en": "12:45"
+            }
+          },
+          {
+            "id": "13:00",
+            "label": {
+              "en": "13:00"
+            }
+          },
+          {
+            "id": "13:15",
+            "label": {
+              "en": "13:15"
+            }
+          },
+          {
+            "id": "13:30",
+            "label": {
+              "en": "13:30"
+            }
+          },
+          {
+            "id": "13:45",
+            "label": {
+              "en": "13:45"
+            }
+          },
+          {
+            "id": "14:00",
+            "label": {
+              "en": "14:00"
+            }
+          },
+          {
+            "id": "14:15",
+            "label": {
+              "en": "14:15"
+            }
+          },
+          {
+            "id": "14:30",
+            "label": {
+              "en": "14:30"
+            }
+          },
+          {
+            "id": "14:45",
+            "label": {
+              "en": "14:45"
+            }
+          },
+          {
+            "id": "15:00",
+            "label": {
+              "en": "15:00"
+            }
+          },
+          {
+            "id": "15:15",
+            "label": {
+              "en": "15:15"
+            }
+          },
+          {
+            "id": "15:30",
+            "label": {
+              "en": "15:30"
+            }
+          },
+          {
+            "id": "15:45",
+            "label": {
+              "en": "15:45"
+            }
+          },
+          {
+            "id": "16:00",
+            "label": {
+              "en": "16:00"
+            }
+          },
+          {
+            "id": "16:15",
+            "label": {
+              "en": "16:15"
+            }
+          },
+          {
+            "id": "16:30",
+            "label": {
+              "en": "16:30"
+            }
+          },
+          {
+            "id": "16:45",
+            "label": {
+              "en": "16:45"
+            }
+          },
+          {
+            "id": "17:00",
+            "label": {
+              "en": "17:00"
+            }
+          },
+          {
+            "id": "17:15",
+            "label": {
+              "en": "17:15"
+            }
+          },
+          {
+            "id": "17:30",
+            "label": {
+              "en": "17:30"
+            }
+          },
+          {
+            "id": "17:45",
+            "label": {
+              "en": "17:45"
+            }
+          },
+          {
+            "id": "18:00",
+            "label": {
+              "en": "18:00"
+            }
+          },
+          {
+            "id": "18:15",
+            "label": {
+              "en": "18:15"
+            }
+          },
+          {
+            "id": "18:30",
+            "label": {
+              "en": "18:30"
+            }
+          },
+          {
+            "id": "18:45",
+            "label": {
+              "en": "18:45"
+            }
+          },
+          {
+            "id": "19:00",
+            "label": {
+              "en": "19:00"
+            }
+          },
+          {
+            "id": "19:15",
+            "label": {
+              "en": "19:15"
+            }
+          },
+          {
+            "id": "19:30",
+            "label": {
+              "en": "19:30"
+            }
+          },
+          {
+            "id": "19:45",
+            "label": {
+              "en": "19:45"
+            }
+          },
+          {
+            "id": "20:00",
+            "label": {
+              "en": "20:00"
+            }
+          },
+          {
+            "id": "20:15",
+            "label": {
+              "en": "20:15"
+            }
+          },
+          {
+            "id": "20:30",
+            "label": {
+              "en": "20:30"
+            }
+          },
+          {
+            "id": "20:45",
+            "label": {
+              "en": "20:45"
+            }
+          },
+          {
+            "id": "21:00",
+            "label": {
+              "en": "21:00"
+            }
+          },
+          {
+            "id": "21:15",
+            "label": {
+              "en": "21:15"
+            }
+          },
+          {
+            "id": "21:30",
+            "label": {
+              "en": "21:30"
+            }
+          },
+          {
+            "id": "21:45",
+            "label": {
+              "en": "21:45"
+            }
+          },
+          {
+            "id": "22:00",
+            "label": {
+              "en": "22:00"
+            }
+          },
+          {
+            "id": "22:15",
+            "label": {
+              "en": "22:15"
+            }
+          },
+          {
+            "id": "22:30",
+            "label": {
+              "en": "22:30"
+            }
+          },
+          {
+            "id": "22:45",
+            "label": {
+              "en": "22:45"
+            }
+          },
+          {
+            "id": "23:00",
+            "label": {
+              "en": "23:00"
+            }
+          },
+          {
+            "id": "23:15",
+            "label": {
+              "en": "23:15"
+            }
+          },
+          {
+            "id": "23:30",
+            "label": {
+              "en": "23:30"
+            }
+          },
+          {
+            "id": "23:45",
+            "label": {
+              "en": "23:45"
+            }
+          }
+        ]
+      },
+      {
+        "id": "active_brightness",
+        "type": "number",
+        "value": 5,
+        "min": 0,
+        "max": 8,
+        "step": 1,
+        "label": {
+          "en": "Display brightness when active (0–8)",
+          "de": "Displayhelligkeit aktiv (0–8)"
+        }
+      },
+      {
+        "id": "standby_brightness",
+        "type": "number",
+        "value": 0,
+        "min": 0,
+        "max": 8,
+        "step": 1,
+        "label": {
+          "en": "Display brightness in standby (0–8)",
+          "de": "Displayhelligkeit im Standby (0–8)"
+        }
+      }
+    ]
+  },
+  {
+    "type": "group",
+    "label": {
+      "en": "Heating control",
+      "de": "Heizregelung"
+    },
+    "children": [
+      {
+        "id": "hysteresis_info",
+        "type": "label",
+        "label": {
+          "en": "Currently set",
+          "de": "Aktuell eingestellt"
+        },
+        "value": "–"
+      },
+      {
+        "id": "hysteresis_low",
+        "type": "dropdown",
+        "value": "-0.4",
+        "label": {
+          "en": "Heating starts at target + …",
+          "de": "Heizen startet bei Soll + …"
+        },
+        "values": [
+          {
+            "id": "-2.6",
+            "label": {
+              "en": "−2.6 °C",
+              "de": "−2,6 °C"
+            }
+          },
+          {
+            "id": "-2.4",
+            "label": {
+              "en": "−2.4 °C",
+              "de": "−2,4 °C"
+            }
+          },
+          {
+            "id": "-2.2",
+            "label": {
+              "en": "−2.2 °C",
+              "de": "−2,2 °C"
+            }
+          },
+          {
+            "id": "-2",
+            "label": {
+              "en": "−2.0 °C",
+              "de": "−2,0 °C"
+            }
+          },
+          {
+            "id": "-1.8",
+            "label": {
+              "en": "−1.8 °C",
+              "de": "−1,8 °C"
+            }
+          },
+          {
+            "id": "-1.6",
+            "label": {
+              "en": "−1.6 °C",
+              "de": "−1,6 °C"
+            }
+          },
+          {
+            "id": "-1.4",
+            "label": {
+              "en": "−1.4 °C",
+              "de": "−1,4 °C"
+            }
+          },
+          {
+            "id": "-1.2",
+            "label": {
+              "en": "−1.2 °C",
+              "de": "−1,2 °C"
+            }
+          },
+          {
+            "id": "-1",
+            "label": {
+              "en": "−1.0 °C",
+              "de": "−1,0 °C"
+            }
+          },
+          {
+            "id": "-0.8",
+            "label": {
+              "en": "−0.8 °C",
+              "de": "−0,8 °C"
+            }
+          },
+          {
+            "id": "-0.6",
+            "label": {
+              "en": "−0.6 °C",
+              "de": "−0,6 °C"
+            }
+          },
+          {
+            "id": "-0.4",
+            "label": {
+              "en": "−0.4 °C (recommended)",
+              "de": "−0,4 °C (empfohlen)"
+            }
+          },
+          {
+            "id": "-0.2",
+            "label": {
+              "en": "−0.2 °C",
+              "de": "−0,2 °C"
+            }
+          }
+        ],
+        "hint": {
+          "en": "Example: target 22.5 °C and −0.4 °C: heating starts below 22.1 °C.",
+          "de": "Beispiel: Soll 22,5 °C und −0,4 °C: Heizen beginnt unter 22,1 °C."
+        }
+      },
+      {
+        "id": "hysteresis_high",
+        "type": "dropdown",
+        "value": "0",
+        "label": {
+          "en": "Heating stops at target + …",
+          "de": "Heizen stoppt bei Soll + …"
+        },
+        "values": [
+          {
+            "id": "0",
+            "label": {
+              "en": "+0.0 °C (recommended)",
+              "de": "+0,0 °C (empfohlen)"
+            }
+          },
+          {
+            "id": "0.2",
+            "label": {
+              "en": "+0.2 °C",
+              "de": "+0,2 °C"
+            }
+          },
+          {
+            "id": "0.4",
+            "label": {
+              "en": "+0.4 °C",
+              "de": "+0,4 °C"
+            }
+          },
+          {
+            "id": "0.6",
+            "label": {
+              "en": "+0.6 °C",
+              "de": "+0,6 °C"
+            }
+          },
+          {
+            "id": "0.8",
+            "label": {
+              "en": "+0.8 °C",
+              "de": "+0,8 °C"
+            }
+          },
+          {
+            "id": "1",
+            "label": {
+              "en": "+1.0 °C",
+              "de": "+1,0 °C"
+            }
+          },
+          {
+            "id": "1.2",
+            "label": {
+              "en": "+1.2 °C",
+              "de": "+1,2 °C"
+            }
+          },
+          {
+            "id": "1.4",
+            "label": {
+              "en": "+1.4 °C",
+              "de": "+1,4 °C"
+            }
+          },
+          {
+            "id": "1.6",
+            "label": {
+              "en": "+1.6 °C",
+              "de": "+1,6 °C"
+            }
+          },
+          {
+            "id": "1.8",
+            "label": {
+              "en": "+1.8 °C",
+              "de": "+1,8 °C"
+            }
+          },
+          {
+            "id": "2",
+            "label": {
+              "en": "+2.0 °C",
+              "de": "+2,0 °C"
+            }
+          },
+          {
+            "id": "2.2",
+            "label": {
+              "en": "+2.2 °C",
+              "de": "+2,2 °C"
+            }
+          },
+          {
+            "id": "2.4",
+            "label": {
+              "en": "+2.4 °C",
+              "de": "+2,4 °C"
+            }
+          },
+          {
+            "id": "2.6",
+            "label": {
+              "en": "+2.6 °C",
+              "de": "+2,6 °C"
+            }
+          }
+        ],
+        "hint": {
+          "en": "A value above 0 lets the room heat beyond the target. The factory setting is −2 / +2 °C.",
+          "de": "Ein Wert über 0 lässt den Raum über den Sollwert hinaus heizen. Die Werkseinstellung ist −2 / +2 °C."
+        }
+      },
+      {
+        "id": "open_window",
+        "type": "checkbox",
+        "value": true,
+        "label": {
+          "en": "Open-window detection",
+          "de": "Fenstererkennung"
+        },
+        "hint": {
+          "en": "The thermostat stops heating and shows \"OP\" when the room temperature drops by more than 1.5 °C within 5 minutes. Switched off, it keeps heating while you air the room.",
+          "de": "Das Thermostat stoppt das Heizen und zeigt „OP“, wenn die Raumtemperatur in 5 Minuten um mehr als 1,5 °C fällt. Ausgeschaltet heizt es beim Lüften weiter."
+        }
+      }
+    ]
+  },
+  {
+    "type": "group",
+    "label": {
+      "en": "Firmware",
+      "de": "Firmware"
+    },
+    "children": [
+      {
+        "id": "firmware_info",
+        "type": "label",
+        "value": "–",
+        "label": {
+          "en": "Installed",
+          "de": "Installiert"
+        }
+      },
+      {
+        "id": "firmware_update",
+        "type": "label",
+        "value": "–",
+        "label": {
+          "en": "Update",
+          "de": "Update"
+        },
+        "hint": {
+          "en": "Homey installs firmware shipped with this app: open the device → Settings → Firmware update.",
+          "de": "Homey installiert die mit dieser App gelieferte Firmware: Gerät öffnen → Einstellungen → Firmware-Update."
+        }
+      }
+    ]
+  }
+]

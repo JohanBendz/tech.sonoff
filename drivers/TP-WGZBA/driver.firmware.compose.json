@@ -1,0 +1,24 @@
+{
+  "updates": [
+    {
+      "changelog": {
+        "en": "Firmware 1.0.5\n- Fixes the setpoint falling back to 5 °C at midnight when a weekly schedule is active\n- Improves temperature compensation so the reported temperature no longer jumps when the heating relay switches",
+        "de": "Firmware 1.0.5\n- Behebt das Zurückfallen des Sollwerts auf 5 °C um Mitternacht bei aktivem Wochenplan\n- Verbessert die Temperaturkompensation, sodass die gemeldete Temperatur beim Schalten des Heizrelais nicht mehr springt"
+      },
+      "device": {
+        "manufacturerName": "SONOFF",
+        "productId": ["TP-WGZBA"]
+      },
+      "files": [
+        {
+          "fileVersion": 4101,
+          "imageType": 8206,
+          "manufacturerCode": 4742,
+          "size": 237248,
+          "name": "SN-TLSR8258-TP-01-v1.0.5.ota",
+          "integrity": "sha512:4244f474055a223e09d9c37256c4735dff020ef3f371112f0d4ac1f5cf976d7b9aeb4f74b60ebd81aca27931ecca0c8b9e5f6b3788938542b0c4d53dcbe5e562"
+        }
+      ]
+    }
+  ]
+}

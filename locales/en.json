@@ -1,1 +1,20 @@
-{}
+{
+  "tpwgzba": {
+    "firmware_current": "up to date",
+    "firmware_available": "version __version__ available",
+    "not_applied": "The thermostat did not accept these settings: __keys__",
+    "notification_firmware_available": "__name__: firmware __installed__ is installed, version __version__ is available. Install it on the device under Settings → Firmware update.",
+    "notification_thresholds_factory": "__name__: the factory heating thresholds (−2 / +2 °C) are active – the thermostat heats up to 2 °C above the target. Change them in the device settings under “Heating control”.",
+    "summary": {
+      "sensitivity_low": "Sensitivity low",
+      "sensitivity_medium": "Sensitivity medium",
+      "sensitivity_high": "Sensitivity high",
+      "radar_off": "Radar off",
+      "dnd_on": "Do not disturb __start__–__end__",
+      "dnd_off": "Do not disturb off",
+      "thresholds": "Start __low__ °C · stop __high__ °C",
+      "window_on": "open-window detection on",
+      "window_off": "open-window detection off"
+    }
+  }
+}

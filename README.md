@@ -22,5 +22,6 @@ Supported devices:
 - ZBMINIL2 - 2 Way Smart Switch
 - ZBMicro - Micro Zigbee USB Smart Adaptor
 - TRVZB - Thermostat
+- TP-WGZBA - Thermostat Core (wall thermostat with relay): radar/display, heating thresholds and open-window settings, heating and open-window sensors, firmware 1.0.5 via Homey's Zigbee OTA
 
 To request additional devices, please use Athom Homey Community Forum or the Github repository.

@@ -1,0 +1,24 @@
+{
+  "type": "boolean",
+  "title": {
+    "en": "Heating",
+    "de": "Heizt"
+  },
+  "desc": {
+    "en": "Whether the thermostat is currently calling for heat (relay on).",
+    "de": "Ob das Thermostat gerade Wärme anfordert (Relais an)."
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/tpwgzba_heating.svg",
+  "insights": true,
+  "insightsTitleTrue": {
+    "en": "Heating started",
+    "de": "Heizen gestartet"
+  },
+  "insightsTitleFalse": {
+    "en": "Heating stopped",
+    "de": "Heizen beendet"
+  }
+}

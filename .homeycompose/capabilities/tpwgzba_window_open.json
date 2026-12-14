@@ -1,0 +1,24 @@
+{
+  "type": "boolean",
+  "title": {
+    "en": "Open window detected",
+    "de": "Fenster offen erkannt"
+  },
+  "desc": {
+    "en": "Whether the thermostat's open-window detection has stopped the heating (\"OP\" on its display).",
+    "de": "Ob die Fenstererkennung des Thermostats das Heizen gestoppt hat („OP“ im Display)."
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/tpwgzba_window.svg",
+  "insights": true,
+  "insightsTitleTrue": {
+    "en": "Open window detected",
+    "de": "Offenes Fenster erkannt"
+  },
+  "insightsTitleFalse": {
+    "en": "Open-window stop ended",
+    "de": "Fenster-Stopp beendet"
+  }
+}

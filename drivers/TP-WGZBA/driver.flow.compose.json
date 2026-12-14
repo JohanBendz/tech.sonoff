@@ -1,0 +1,146 @@
+{
+  "triggers": [
+    {
+      "id": "tpwgzba_heating_true",
+      "title": {
+        "en": "Heating started",
+        "de": "Das Heizen wurde gestartet"
+      }
+    },
+    {
+      "id": "tpwgzba_heating_false",
+      "title": {
+        "en": "Heating stopped",
+        "de": "Das Heizen wurde beendet"
+      }
+    },
+    {
+      "id": "tpwgzba_window_open_true",
+      "title": {
+        "en": "An open window was detected",
+        "de": "Ein offenes Fenster wurde erkannt"
+      },
+      "hint": {
+        "en": "The thermostat stops heating when the temperature drops quickly (\"OP\" on its display).",
+        "de": "Das Thermostat stoppt das Heizen, wenn die Temperatur schnell fällt („OP“ im Display)."
+      }
+    },
+    {
+      "id": "tpwgzba_window_open_false",
+      "title": {
+        "en": "The open-window stop ended",
+        "de": "Der Fenster-Stopp wurde beendet"
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "id": "tpwgzba_is_heating",
+      "title": {
+        "en": "Is !{{heating|not heating}}",
+        "de": "Heizt !{{gerade|gerade nicht}}"
+      }
+    },
+    {
+      "id": "tpwgzba_window_is_open",
+      "title": {
+        "en": "Open window !{{is|is not}} detected",
+        "de": "Offenes Fenster !{{ist|ist nicht}} erkannt"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "title": {
+        "en": "Set radar",
+        "de": "Radar einstellen"
+      },
+      "titleFormatted": {
+        "en": "Set radar: detection [[detection]], sensitivity [[sensitivity]], do not disturb [[do_not_disturb]]",
+        "de": "Radar einstellen: Erkennung [[detection]], Empfindlichkeit [[sensitivity]], Nicht stören [[do_not_disturb]]"
+      },
+      "args": [
+        {
+          "type": "dropdown",
+          "name": "detection",
+          "title": {
+            "en": "Radar detection",
+            "de": "Radarerkennung"
+          },
+          "values": [
+            {
+              "id": "on",
+              "title": {
+                "en": "On",
+                "de": "An"
+              }
+            },
+            {
+              "id": "off",
+              "title": {
+                "en": "Off",
+                "de": "Aus"
+              }
+            }
+          ]
+        },
+        {
+          "type": "dropdown",
+          "name": "sensitivity",
+          "title": {
+            "en": "Sensitivity",
+            "de": "Empfindlichkeit"
+          },
+          "values": [
+            {
+              "id": "high",
+              "title": {
+                "en": "High",
+                "de": "Hoch"
+              }
+            },
+            {
+              "id": "medium",
+              "title": {
+                "en": "Medium",
+                "de": "Mittel"
+              }
+            },
+            {
+              "id": "low",
+              "title": {
+                "en": "Low",
+                "de": "Niedrig"
+              }
+            }
+          ]
+        },
+        {
+          "type": "dropdown",
+          "name": "do_not_disturb",
+          "title": {
+            "en": "Do not disturb",
+            "de": "Nicht stören"
+          },
+          "values": [
+            {
+              "id": "off",
+              "title": {
+                "en": "Off",
+                "de": "Aus"
+              }
+            },
+            {
+              "id": "on",
+              "title": {
+                "en": "On",
+                "de": "An"
+              }
+            }
+          ]
+        }
+      ],
+      "id": "tpwgzba_set_radar"
+    }
+  ]
+}

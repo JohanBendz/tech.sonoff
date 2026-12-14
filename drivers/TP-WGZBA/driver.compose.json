@@ -1,0 +1,58 @@
+{
+  "id": "TP-WGZBA",
+  "name": {
+    "en": "SONOFF Thermostat Core (TP-WGZBA)",
+    "de": "SONOFF Thermostat Core (TP-WGZBA)"
+  },
+  "class": "thermostat",
+  "platforms": [
+    "local"
+  ],
+  "connectivity": [
+    "zigbee"
+  ],
+  "images": {
+    "small": "{{driverAssetsPath}}/images/small.png",
+    "large": "{{driverAssetsPath}}/images/large.png",
+    "xlarge": "{{driverAssetsPath}}/images/xlarge.png"
+  },
+  "capabilities": [
+    "target_temperature",
+    "measure_temperature",
+    "tpwgzba_heating",
+    "tpwgzba_window_open"
+  ],
+  "capabilitiesOptions": {
+    "target_temperature": {
+      "min": 5,
+      "max": 30,
+      "step": 0.5
+    }
+  },
+  "zigbee": {
+    "manufacturerName": "SONOFF",
+    "productId": [
+      "TP-WGZBA"
+    ],
+    "endpoints": {
+      "1": {
+        "clusters": [
+          0,
+          3,
+          513,
+          64529
+        ],
+        "bindings": [
+          513
+        ]
+      }
+    },
+    "learnmode": {
+      "image": "{{driverAssetsPath}}/learnmode.svg",
+      "instruction": {
+        "en": "Put the thermostat into Zigbee pairing mode as described in its manual. A thermostat that was just removed from Homey joins again by itself.",
+        "de": "Versetze das Thermostat wie in der Anleitung beschrieben in den Zigbee-Kopplungsmodus. Ein Thermostat, das gerade aus Homey entfernt wurde, verbindet sich von selbst wieder."
+      }
+    }
+  }
+}

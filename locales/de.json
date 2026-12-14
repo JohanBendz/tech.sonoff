@@ -1,0 +1,20 @@
+{
+  "tpwgzba": {
+    "firmware_current": "aktuell",
+    "firmware_available": "Version __version__ verfügbar",
+    "not_applied": "Das Thermostat hat diese Einstellungen nicht übernommen: __keys__",
+    "notification_firmware_available": "__name__: Firmware __installed__ ist installiert, Version __version__ ist verfügbar. Installieren am Gerät unter Einstellungen → Firmware-Update.",
+    "notification_thresholds_factory": "__name__: Die Werkseinstellung der Heizschwellen (−2 / +2 °C) ist aktiv – das Thermostat heizt bis 2 °C über den Sollwert. Ändern in den Geräteeinstellungen unter „Heizregelung“.",
+    "summary": {
+      "sensitivity_low": "Empfindlichkeit niedrig",
+      "sensitivity_medium": "Empfindlichkeit mittel",
+      "sensitivity_high": "Empfindlichkeit hoch",
+      "radar_off": "Radar aus",
+      "dnd_on": "Nicht stören __start__–__end__",
+      "dnd_off": "Nicht stören aus",
+      "thresholds": "Start __low__ °C · Stopp __high__ °C",
+      "window_on": "Fenstererkennung an",
+      "window_off": "Fenstererkennung aus"
+    }
+  }
+}

@@ -1,3 +1,11 @@
+Hi there!
+The SONOFF Zigbee app for Homey has been handed over to Drenso and is now the official SONOFF app.
+All further development, bug reports, feature requests and support will be handled by Drenso. Please refer to the new repository:
+[https://github.com/drenso/tech.sonoff](https://github.com/drenso/tech.sonoff?utm_source=chatgpt.com)
+Thank you for your contributions and support over the years. The app is in good hands, and I'm looking forward to seeing it continue to grow! 😊
+// Johan
+
+
 ### SONOFF Zigbee
 Adds support for SONOFF Zigbee devices
 
@@ -22,5 +30,3 @@ Supported devices:
 - ZBMINIL2 - 2 Way Smart Switch
 - ZBMicro - Micro Zigbee USB Smart Adaptor
 - TRVZB - Thermostat
-
-To request additional devices, please use Athom Homey Community Forum or the Github repository.
